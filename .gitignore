@@ -162,3 +162,4 @@ gui/slint-crud-application/target
 
 **/.claude/settings.local.json
 parser/ini-parser/_build
+parser/csv/_build
